@@ -33,28 +33,34 @@
 .hero {
   isolation: isolate;
   overflow: hidden;
+  position: relative;
 }
+
+/* Background video - only new addition */
+.hero-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: -2;
+}
+
+/* Keep original image as fallback */
 .hero::before {
   content: "";
   position: absolute;
   inset: 0;
-  z-index: -2;
+  z-index: -3;
   background-image: var(--hero);
   background-position: center;
   background-size: cover;
   animation: heroImageDrift 22s ease-in-out infinite alternate;
   will-change: transform;
 }
-.hero-video {
-  position: absolute;
-  inset: 0;
-  z-index: -2;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center;
-}
 .hero-overlay { z-index: -1; }
+
 .hero-content > * {
   opacity: 0;
   animation: heroContentEnter .85s cubic-bezier(.2,.75,.25,1) forwards;
@@ -176,10 +182,10 @@
 <!-- HERO SECTION -->
 <section class="hero" style="--hero:url(https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=2000&q=85)">
 
-  <!-- NEW TRAVEL BACKGROUND VIDEO -->
-  <video class="hero-video" autoplay muted loop playsinline preload="auto"
+  <!-- Background travel video -->
+  <video class="hero-video" autoplay muted loop playsinline preload="metadata"
     poster="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=2000&q=85">
-    <source src="assets/videos/home-travel.mp4" type="video/mp4">
+    <source src="https://videos.pexels.com/video-files/20266120/20266120-hd_1920_1080_24fps.mp4" type="video/mp4">
   </video>
 
   <div class="hero-overlay"></div>
