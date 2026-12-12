@@ -12,204 +12,49 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 
-<!-- HOME PAGE ANIMATIONS -->
 <style>
-@keyframes heroZoom {
-  from { background-size: 100% 100%; }
-  to { background-size: 112% 112%; }
-}
-
-@keyframes fadeUp {
-  from {
-    opacity: 0;
-    transform: translateY(35px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-@keyframes fadeRight {
-  from {
-    opacity: 0;
-    transform: translateX(-35px);
-  }
-  to {
-    opacity: 1;
-    transform: translateX(0);
-  }
-}
-
-@keyframes stampIn {
-  from {
-    opacity: 0;
-    transform: translateX(25px);
-  }
-  to {
-    opacity: 1;
-    transform: translateX(0);
-  }
-}
-
-@keyframes floating {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-7px); }
-}
-
-@keyframes sparkle {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(360deg); }
-}
-
-/* Hero animation */
+/* FAMILY TOUR VIDEO BACKGROUND */
 .hero {
   position: relative;
+  isolation: isolate;
   overflow: hidden;
+  background-image: var(--hero);
   background-position: center;
   background-size: cover;
-  animation: heroZoom 22s ease-in-out infinite alternate;
 }
 
-.hero-content > * {
-  animation: fadeRight 1s ease both;
+.hero-video {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  pointer-events: none;
 }
 
-.hero-content .eyebrow {
-  animation-delay: .2s;
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
 }
 
-.hero-content h1 {
-  animation-delay: .4s;
-}
-
-.hero-content p {
-  animation-delay: .65s;
-}
-
-.hero-content .actions {
-  animation: fadeUp 1s .85s both;
-}
-
+.hero-content,
 .hero-stamp {
-  animation: stampIn 1.2s 1s both;
-}
-
-/* Booking bar floating */
-.booking-bar {
   position: relative;
   z-index: 2;
-  animation: floating 6s ease-in-out 2s infinite;
-  box-shadow: 0 15px 35px rgba(7, 27, 52, .10);
 }
 
-/* Scroll reveal animation */
-.motion-reveal {
-  opacity: 0;
-  transform: translateY(35px);
-  transition:
-    opacity .8s ease,
-    transform .8s cubic-bezier(.2,.7,.2,1);
-  transition-delay: var(--delay, 0ms);
-}
-
-.motion-reveal.visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-/* Service cards */
-.service-card,
-.vehicle-card,
-.destination-card {
-  transition:
-    transform .4s ease,
-    box-shadow .4s ease;
-}
-
-.service-card:hover,
-.vehicle-card:hover,
-.destination-card:hover {
-  transform: translateY(-9px);
-  box-shadow: 0 18px 38px rgba(7,27,52,.14);
-}
-
-/* Vehicle and destination image zoom */
-.vehicle-photo img,
-.destination-card img {
-  transition: transform .7s ease;
-}
-
-.vehicle-card:hover .vehicle-photo img,
-.destination-card:hover img {
-  transform: scale(1.07);
-}
-
-/* Buttons hover */
-.btn {
-  transition:
-    transform .3s ease,
-    box-shadow .3s ease;
-}
-
-.btn:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 10px 25px rgba(0,0,0,.18);
-}
-
-/* CTA decoration */
-.cta-band {
-  position: relative;
-  overflow: hidden;
-}
-
-.cta-band::after {
-  content: "✦";
-  position: absolute;
-  right: 8%;
-  top: 5%;
-  font-size: clamp(100px, 18vw, 250px);
-  color: rgba(255,255,255,.10);
-  pointer-events: none;
-  animation: sparkle 25s linear infinite;
-}
-
-/* Smooth scrolling */
-html {
-  scroll-behavior: smooth;
-}
-
-/* Mobile animation performance */
 @media (max-width: 768px) {
-  .hero {
-    animation-duration: 28s;
-  }
-
-  .booking-bar {
-    animation: none;
-  }
-
-  .service-card:hover,
-  .vehicle-card:hover,
-  .destination-card:hover {
-    transform: none;
+  .hero-video {
+    object-position: center;
   }
 }
 
-/* Accessibility */
 @media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    animation-duration: .01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: .01ms !important;
-    scroll-behavior: auto !important;
-  }
-
-  .motion-reveal {
-    opacity: 1;
-    transform: none;
+  .hero-video {
+    display: none;
   }
 }
 </style>
@@ -253,8 +98,22 @@ html {
 
 <main>
 
-<!-- HERO SECTION -->
-<section class="hero" style="--hero:url(https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=2000&q=85)">
+<!-- HERO SECTION WITH FAMILY TOUR VIDEO -->
+<section class="hero" style="--hero:url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=2000&q=85')">
+
+  <video class="hero-video"
+         autoplay
+         muted
+         loop
+         playsinline
+         preload="metadata"
+         poster="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=2000&q=85"
+         aria-hidden="true">
+
+    <source src="https://videos.pexels.com/video-files/20266120/20266120-hd_1920_1080_24fps.mp4" type="video/mp4">
+
+  </video>
+
   <div class="hero-overlay"></div>
 
   <div class="container hero-content reveal">
@@ -271,6 +130,7 @@ html {
   <div class="hero-stamp">
     YOUR INDIA, YOUR WAY <b>✦</b> SAFE · COMFORTABLE · RELIABLE
   </div>
+
 </section>
 
 <!-- BOOKING BAR -->
@@ -499,55 +359,6 @@ html {
 <button id="toTop" aria-label="Back to top">↑</button>
 
 <script src="assets/js/main.js"></script>
-
-<!-- SCROLL ANIMATION SCRIPT -->
-<script>
-document.addEventListener("DOMContentLoaded", function () {
-
-  const elements = document.querySelectorAll(
-    ".section-head, .service-card, .vehicle-card, .destination-card, .cta-band .container"
-  );
-
-  elements.forEach(function(element, index) {
-    element.classList.add("motion-reveal");
-    element.style.setProperty(
-      "--delay",
-      (index % 4) * 100 + "ms"
-    );
-  });
-
-  if ("IntersectionObserver" in window) {
-
-    const observer = new IntersectionObserver(function(entries, observer) {
-
-      entries.forEach(function(entry) {
-
-        if (entry.isIntersecting) {
-          entry.target.classList.add("visible");
-          observer.unobserve(entry.target);
-        }
-
-      });
-
-    }, {
-      threshold: 0.12,
-      rootMargin: "0px 0px -30px 0px"
-    });
-
-    elements.forEach(function(element) {
-      observer.observe(element);
-    });
-
-  } else {
-
-    elements.forEach(function(element) {
-      element.classList.add("visible");
-    });
-
-  }
-
-});
-</script>
 
 </body>
 </html>
