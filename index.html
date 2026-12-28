@@ -189,6 +189,39 @@
   transform: scale(1.12);
 }
 
+/* Header logo and brand name */
+.site-header .brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+.site-header .brand-logo {
+  width: 58px;
+  height: 58px;
+  max-width: 58px;
+  max-height: 58px;
+  object-fit: contain;
+  display: block;
+  flex-shrink: 0;
+}
+.site-header .brand-name {
+  display: block;
+  color: #10243a;
+  font-family: "DM Sans", sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+.site-header .brand-name small {
+  display: block;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin-top: 4px;
+}
 @media (max-width: 900px) {
   .premium-destination-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -218,6 +251,19 @@
   .premium-destination-grid .destination-card small {
     font-size: 11px;
   }
+  .site-header .brand-logo {
+    width: 46px;
+    height: 46px;
+    max-width: 46px;
+    max-height: 46px;
+  }
+  .site-header .brand-name {
+    font-size: 13px;
+  }
+  .site-header .brand-name small {
+    font-size: 8px;
+    letter-spacing: 1.5px;
+  }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
@@ -228,29 +274,15 @@
   }
   .motion-item { opacity: 1; transform: none; }
 }
-  /* Header logo size fix */
-.site-header .brand {
-  display: flex !important;
-  align-items: center !important;
-}
-
-.site-header .brand img.brand-logo {
-  width: 65px !important;
-  height: 65px !important;
-  max-width: 65px !important;
-  max-height: 65px !important;
-  object-fit: contain !important;
-  display: block !important;
-}
 </style>
 </head>
 
-<a class="brand" href="index.html">
-  <img
-    src="Kantaliya Tour &amp; Travels Emblem.png"
-    alt="Kantaliya Tour & Travels Logo"
-    style="width:70px !important; height:70px !important; max-width:70px !important; object-fit:contain; display:block;">
-</a>
+<body>
+
+<div class="topbar">
+  <div class="container top-inner">
+    <span data-en="✦ Travel across India, made personal" data-hi="✦ पूरे भारत में यादगार सफर">✦ Travel across India, made personal</span>
+    <span>
       <a href="tel:+919829699517">+91 98296 99517</a> ·
       <span data-en="All India Services" data-hi="पूरे भारत में सेवाएँ">All India Services</span>
     </span>
@@ -259,12 +291,17 @@
 
 <header class="site-header">
   <div class="container nav-wrap">
- <a class="brand" href="index.html">
-  <img
-    src="Kantaliya Tour &amp; Travels Emblem.png"
-    alt="Kantaliya Tour & Travels Logo"
-    class="brand-logo">
-</a>
+
+    <a class="brand" href="index.html">
+      <img
+        src="Kantaliya%20Tour%20%26%20Travels%20Emblem.png"
+        alt="Kantaliya Tour & Travels Logo"
+        class="brand-logo">
+      <span class="brand-name">
+        KANTALIYA
+        <small>TOUR &amp; TRAVELS</small>
+      </span>
+    </a>
 
     <button class="menu-toggle" aria-label="Open menu">☰</button>
 
