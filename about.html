@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Discover Kantaliya Tour & Travels – your travel partner for comfortable local rides, outstation journeys and memorable holidays across India.">
+<meta name="description" content="Discover Kantaliya Tour & Travels, owned by Mohammad Rafik. Explore car deals, comfortable rides and travel services across India.">
 <meta name="theme-color" content="#101d32">
 <title>About Us | Kantaliya Tour & Travels</title>
 
@@ -15,20 +15,15 @@
 <link rel="stylesheet" href="assets/css/style.css">
 
 <style>
-/* ABOUT PAGE PREMIUM DESIGN */
-
 :root {
-  --about-navy: #101d32;
-  --about-gold: #c9a45c;
-  --about-cream: #f8f6f1;
-  --about-text: #657083;
+  --navy: #101d32;
+  --gold: #c9a45c;
+  --cream: #f8f6f1;
+  --text: #657083;
 }
 
 html { scroll-behavior: smooth; }
-
-body {
-  overflow-x: hidden;
-}
+body { overflow-x: hidden; }
 
 /* HERO */
 
@@ -36,21 +31,20 @@ body {
   min-height: 660px;
   height: 82vh;
   max-height: 850px;
-  position: relative;
   display: flex;
   align-items: center;
-  background:
-    linear-gradient(90deg, rgba(9,19,34,.88), rgba(9,19,34,.45), rgba(9,19,34,.15)),
-    url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=2200&q=90") center/cover;
-  overflow: hidden;
+  position: relative;
   color: white;
+  background:
+    linear-gradient(90deg,rgba(9,19,34,.88),rgba(9,19,34,.45),rgba(9,19,34,.15)),
+    url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=2200&q=90") center/cover;
 }
 
 .about-hero::before {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(0deg, rgba(9,19,34,.55), transparent 55%);
+  background: linear-gradient(0deg,rgba(9,19,34,.55),transparent 55%);
 }
 
 .hero-content {
@@ -76,22 +70,19 @@ body {
   content: "";
   width: 35px;
   height: 1px;
-  background: var(--about-gold);
+  background: var(--gold);
 }
 
 .about-hero h1 {
-  font-family: 'Playfair Display', serif;
-  font-size: clamp(48px, 7vw, 88px);
+  font-family: 'Playfair Display',serif;
+  font-size: clamp(48px,7vw,88px);
   line-height: 1.12;
   font-weight: 500;
   margin: 0 0 24px;
-  color: #fff;
+  color: white;
 }
 
-.about-hero h1 em {
-  color: #e0bd7d;
-  font-weight: 500;
-}
+.about-hero h1 em { color: #e0bd7d; }
 
 .about-hero p {
   max-width: 550px;
@@ -106,12 +97,11 @@ body {
   gap: 18px;
   margin-top: 25px;
   padding: 16px 26px;
-  background: var(--about-gold);
+  background: var(--gold);
   color: #111d30;
   font-size: 13px;
   font-weight: 800;
   text-decoration: none;
-  letter-spacing: .5px;
   transition: .35s ease;
 }
 
@@ -120,8 +110,6 @@ body {
   transform: translateY(-5px);
   box-shadow: 0 15px 35px #0004;
 }
-
-/* DECORATIVE SCROLL */
 
 .scroll-note {
   position: absolute;
@@ -140,10 +128,10 @@ body {
   content: "";
   width: 1px;
   height: 55px;
-  background: var(--about-gold);
+  background: var(--gold);
 }
 
-/* INTRO SECTION */
+/* INTRO */
 
 .about-intro {
   padding-top: 115px;
@@ -167,9 +155,7 @@ body {
   transition: transform .8s ease;
 }
 
-.about-visual:hover img {
-  transform: scale(1.025);
-}
+.about-visual:hover img { transform: scale(1.025); }
 
 .about-visual::after {
   content: "";
@@ -178,8 +164,8 @@ body {
   bottom: 0;
   width: 70%;
   height: 70%;
-  border-right: 2px solid var(--about-gold);
-  border-bottom: 2px solid var(--about-gold);
+  border-right: 2px solid var(--gold);
+  border-bottom: 2px solid var(--gold);
   z-index: -1;
 }
 
@@ -187,7 +173,7 @@ body {
   position: absolute;
   left: -20px;
   bottom: 70px;
-  background: var(--about-navy);
+  background: var(--navy);
   color: white;
   padding: 23px 30px;
   box-shadow: 0 15px 35px #0002;
@@ -196,7 +182,7 @@ body {
 .image-caption strong {
   display: block;
   color: #e2c17f;
-  font-family: 'Playfair Display', serif;
+  font-family: 'Playfair Display',serif;
   font-size: 23px;
 }
 
@@ -205,8 +191,7 @@ body {
   letter-spacing: 1px;
 }
 
-.about-copy .eyebrow,
-.section-heading .eyebrow {
+.eyebrow {
   color: #aa8547;
   font-size: 11px;
   letter-spacing: 3px;
@@ -215,22 +200,20 @@ body {
 
 .about-copy h2,
 .section-heading h2 {
-  font-family: 'Playfair Display', serif;
-  color: var(--about-navy);
-  font-size: clamp(35px, 4vw, 51px);
+  font-family: 'Playfair Display',serif;
+  color: var(--navy);
+  font-size: clamp(35px,4vw,51px);
   line-height: 1.2;
   font-weight: 500;
   margin: 20px 0;
 }
 
 .about-copy h2 em,
-.section-heading h2 em {
-  color: #b28b4e;
-}
+.section-heading h2 em { color: #b28b4e; }
 
 .about-copy p {
   font-size: 15px;
-  color: var(--about-text);
+  color: var(--text);
   line-height: 2;
   margin-bottom: 18px;
 }
@@ -240,11 +223,11 @@ body {
   align-items: center;
   gap: 15px;
   margin-top: 20px;
-  color: var(--about-navy);
+  color: var(--navy);
   font-weight: 800;
   text-decoration: none;
   font-size: 13px;
-  border-bottom: 1px solid var(--about-gold);
+  border-bottom: 1px solid var(--gold);
   padding-bottom: 10px;
   transition: .3s;
 }
@@ -254,10 +237,156 @@ body {
   color: #b28b4e;
 }
 
-/* PROMISE SECTION */
+/* OWNER PROFILE */
+
+.owner-profile-section {
+  background: #f8f6f1;
+  padding: 110px 0;
+  overflow: hidden;
+  border-top: 1px solid #eee9df;
+}
+
+.owner-profile-inner {
+  max-width: 1150px;
+  margin: auto;
+  padding: 0 25px;
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  gap: 85px;
+  align-items: center;
+}
+
+.owner-profile-image {
+  position: relative;
+  padding: 0 20px 25px 0;
+}
+
+.owner-profile-image::before {
+  content: "";
+  position: absolute;
+  top: -20px;
+  left: -20px;
+  width: 100px;
+  height: 100px;
+  border-top: 2px solid var(--gold);
+  border-left: 2px solid var(--gold);
+  transition: .5s ease;
+}
+
+.owner-profile-image::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 75%;
+  height: 75%;
+  border-right: 2px solid var(--gold);
+  border-bottom: 2px solid var(--gold);
+  z-index: 0;
+}
+
+.owner-profile-image img {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 570px;
+  object-fit: cover;
+  object-position: center 25%;
+  display: block;
+  box-shadow: 0 20px 50px rgba(0,0,0,.12);
+  transition: transform .7s ease,filter .7s ease;
+}
+
+.owner-profile-image:hover img {
+  transform: scale(1.025);
+  filter: brightness(1.04);
+}
+
+.owner-profile-image:hover::before {
+  transform: translate(-7px,-7px);
+}
+
+.owner-eyebrow {
+  color: #b28b4e;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 4px;
+}
+
+.owner-profile-content h2 {
+  font-family: 'Playfair Display',serif;
+  font-size: clamp(38px,5vw,58px);
+  line-height: 1.15;
+  font-weight: 500;
+  color: var(--navy);
+  margin: 20px 0 12px;
+}
+
+.owner-profile-content h2 em { color: #b28b4e; }
+
+.owner-designation {
+  display: inline-block;
+  padding: 10px 16px;
+  background: var(--navy);
+  color: #e3c58b;
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.owner-profile-content p {
+  color: var(--text);
+  font-size: 15px;
+  line-height: 2;
+  margin-bottom: 17px;
+}
+
+.owner-signature {
+  margin-top: 32px;
+  padding-left: 20px;
+  border-left: 3px solid var(--gold);
+}
+
+.owner-signature strong {
+  display: block;
+  font-family: 'Playfair Display',serif;
+  font-size: 25px;
+  color: var(--navy);
+}
+
+.owner-signature span {
+  display: block;
+  margin-top: 5px;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #9b855f;
+}
+
+.owner-contact {
+  display: inline-flex;
+  margin-top: 30px;
+  padding: 15px 24px;
+  background: var(--navy);
+  color: white;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  transition: .35s;
+}
+
+.owner-contact:hover {
+  background: var(--gold);
+  color: var(--navy);
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px #0002;
+}
+
+/* PROMISE */
 
 .promise-section {
-  background: var(--about-cream);
+  background: var(--cream);
   padding: 110px 0;
 }
 
@@ -268,14 +397,14 @@ body {
 }
 
 .section-heading p {
-  color: var(--about-text);
+  color: var(--text);
   line-height: 1.9;
   font-size: 15px;
 }
 
 .promise-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3,1fr);
   gap: 25px;
 }
 
@@ -293,7 +422,7 @@ body {
   position: absolute;
   width: 100%;
   height: 3px;
-  background: var(--about-gold);
+  background: var(--gold);
   bottom: 0;
   left: -100%;
   transition: .4s;
@@ -304,9 +433,7 @@ body {
   box-shadow: 0 20px 45px rgba(16,29,50,.09);
 }
 
-.promise-card:hover::before {
-  left: 0;
-}
+.promise-card:hover::before { left: 0; }
 
 .promise-icon {
   width: 58px;
@@ -321,34 +448,33 @@ body {
 }
 
 .promise-card:hover .promise-icon {
-  background: var(--about-navy);
+  background: var(--navy);
   color: white;
   transform: rotateY(180deg);
 }
 
 .promise-card h3 {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Playfair Display',serif;
   font-size: 23px;
-  color: var(--about-navy);
+  color: var(--navy);
   font-weight: 600;
   margin-bottom: 15px;
 }
 
 .promise-card p {
-  color: var(--about-text);
+  color: var(--text);
   font-size: 14px;
   line-height: 1.9;
 }
 
-/* EXPERIENCE BANNER */
+/* EXPERIENCE */
 
 .experience-section {
-  position: relative;
   min-height: 470px;
   display: flex;
   align-items: center;
   background:
-    linear-gradient(rgba(10,24,42,.87), rgba(10,24,42,.87)),
+    linear-gradient(rgba(10,24,42,.87),rgba(10,24,42,.87)),
     url("https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=2000&q=85") center/cover fixed;
   color: white;
   text-align: center;
@@ -363,22 +489,18 @@ body {
 .experience-content .eyebrow {
   color: #e4c78f;
   letter-spacing: 4px;
-  font-size: 11px;
-  font-weight: 800;
 }
 
 .experience-content h2 {
-  font-family: 'Playfair Display', serif;
-  font-size: clamp(37px, 5vw, 58px);
+  font-family: 'Playfair Display',serif;
+  font-size: clamp(37px,5vw,58px);
   font-weight: 500;
   line-height: 1.2;
   margin: 22px 0;
   color: white;
 }
 
-.experience-content h2 em {
-  color: #e0bd7d;
-}
+.experience-content h2 em { color: #e0bd7d; }
 
 .experience-content p {
   color: #d7dce4;
@@ -388,46 +510,36 @@ body {
   margin: auto;
 }
 
-.experience-content .hero-button {
-  margin-top: 30px;
-}
-
-/* FINAL CTA */
+/* CTA */
 
 .about-cta {
   padding: 100px 20px;
-  background: #f8f6f1;
+  background: var(--cream);
   text-align: center;
 }
 
 .about-cta h2 {
-  font-family: 'Playfair Display', serif;
-  font-size: clamp(35px, 5vw, 53px);
-  color: var(--about-navy);
+  font-family: 'Playfair Display',serif;
+  font-size: clamp(35px,5vw,53px);
+  color: var(--navy);
   font-weight: 500;
   margin-bottom: 18px;
 }
 
-.about-cta h2 em {
-  color: #b18b50;
-}
+.about-cta h2 em { color: #b18b50; }
 
 .about-cta p {
-  color: var(--about-text);
+  color: var(--text);
   font-size: 15px;
   line-height: 1.9;
 }
 
-.about-cta .hero-button {
-  margin-top: 25px;
-}
-
-/* REVEAL ANIMATION */
+/* ANIMATIONS */
 
 .reveal-about {
   opacity: 0;
   transform: translateY(45px);
-  transition: opacity .9s ease, transform .9s cubic-bezier(.2,.7,.2,1);
+  transition: opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1);
 }
 
 .reveal-about.visible {
@@ -435,63 +547,46 @@ body {
   transform: translateY(0);
 }
 
-.reveal-left {
-  transform: translateX(-50px);
-}
+.reveal-left { transform: translateX(-50px); }
+.reveal-right { transform: translateX(50px); }
 
-.reveal-left.visible {
-  transform: translateX(0);
-}
-
-.reveal-right {
-  transform: translateX(50px);
-}
-
-.reveal-right.visible {
-  transform: translateX(0);
-}
+.reveal-left.visible,
+.reveal-right.visible { transform: translateX(0); }
 
 @keyframes heroEnter {
-  from {
-    opacity: 0;
-    transform: translateY(35px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+  from { opacity: 0; transform: translateY(35px); }
+  to { opacity: 1; transform: translateY(0); }
 }
 
 /* RESPONSIVE */
 
-@media(max-width: 900px) {
-  .about-intro {
-    gap: 45px;
-  }
-
-  .promise-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
+@media(max-width:900px) {
+  .about-intro { gap: 45px; }
+  .owner-profile-inner { gap: 45px; }
+  .promise-grid { grid-template-columns: repeat(2,1fr); }
 }
 
-@media(max-width: 650px) {
+@media(max-width:700px) {
+  .owner-profile-inner {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+
+  .owner-profile-section { padding: 75px 0; }
+
+  .owner-profile-image img { height: 480px; }
+}
+
+@media(max-width:650px) {
   .about-hero {
     min-height: 570px;
     height: 75vh;
     background-position: center;
   }
 
-  .about-hero h1 {
-    font-size: 49px;
-  }
-
-  .about-hero p {
-    font-size: 14px;
-  }
-
-  .scroll-note {
-    display: none;
-  }
+  .about-hero h1 { font-size: 49px; }
+  .about-hero p { font-size: 14px; }
+  .scroll-note { display: none; }
 
   .about-intro {
     grid-template-columns: 1fr;
@@ -500,38 +595,19 @@ body {
     padding-bottom: 75px;
   }
 
-  .about-visual img {
-    height: 380px;
-  }
+  .about-visual img { height: 380px; }
+  .image-caption { left: 0; bottom: 55px; }
 
-  .image-caption {
-    left: 0;
-    bottom: 55px;
-  }
+  .promise-section { padding: 75px 0; }
+  .promise-grid { grid-template-columns: 1fr; }
+  .promise-card { padding: 32px 25px; }
 
-  .promise-section {
-    padding: 75px 0;
-  }
-
-  .promise-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .promise-card {
-    padding: 32px 25px;
-  }
-
-  .experience-section {
-    background-attachment: scroll;
-  }
-
-  .about-cta {
-    padding: 75px 20px;
-  }
+  .experience-section { background-attachment: scroll; }
+  .about-cta { padding: 75px 20px; }
 }
 
-@media(prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
     scroll-behavior: auto !important;
     animation-duration: .01ms !important;
     transition-duration: .01ms !important;
@@ -547,7 +623,7 @@ body {
 
 <body>
 
-<!-- TOP BAR -->
+<!-- TOPBAR -->
 <div class="topbar">
   <div class="container top-inner">
     <span data-en="✦ Travel across India, made personal" data-hi="✦ पूरे भारत में यादगार सफर">✦ Travel across India, made personal</span>
@@ -558,10 +634,9 @@ body {
   </div>
 </div>
 
-<!-- NAVIGATION -->
+<!-- HEADER -->
 <header class="site-header">
   <div class="container nav-wrap">
-
     <a class="brand" href="index.html">
       <span class="brand-mark">K</span>
       <span>KANTALIYA<small>TOUR & TRAVELS</small></span>
@@ -580,7 +655,6 @@ body {
       <a href="booking.html" class="nav-book">Book Now ↗</a>
       <button id="langToggle" class="lang-btn">हिंदी</button>
     </nav>
-
   </div>
 </header>
 
@@ -590,27 +664,21 @@ body {
 <section class="about-hero">
   <div class="container">
     <div class="hero-content">
-
       <span class="hero-tag">KANTALIYA TOUR & TRAVELS</span>
 
-      <h1>
-        Your Journey,<br>
-        <em>Our Commitment.</em>
-      </h1>
+      <h1>Your Journey,<br><em>Our Commitment.</em></h1>
 
       <p>
-        Every journey has a story. We help make yours more comfortable,
-        convenient and memorable with thoughtful travel planning
-        across India.
+        Every journey has a story. We help make yours more
+        comfortable, convenient and memorable with thoughtful
+        travel planning across India.
       </p>
 
       <a href="booking.html" class="hero-button">
         PLAN YOUR JOURNEY <span>↗</span>
       </a>
-
     </div>
   </div>
-
   <div class="scroll-note">SCROLL TO EXPLORE</div>
 </section>
 
@@ -618,30 +686,25 @@ body {
 <section class="container about-intro">
 
   <div class="about-visual reveal-about reveal-left">
-
     <img
       src="https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?auto=format&fit=crop&w=1100&q=90"
-      alt="Beautiful Rajasthan architecture and travel">
+      alt="Beautiful Rajasthan architecture and travel"
+      loading="lazy">
 
     <div class="image-caption">
       <strong>Explore India</strong>
       <span>DISCOVER MORE · TRAVEL BETTER</span>
     </div>
-
   </div>
 
   <div class="about-copy reveal-about reveal-right">
-
     <span class="eyebrow">THE KANTALIYA EXPERIENCE</span>
 
-    <h2>
-      Travel should feel
-      <em>effortless.</em>
-    </h2>
+    <h2>Travel should feel <em>effortless.</em></h2>
 
     <p>
-      At Kantaliya Tour & Travels, we believe every journey should
-      begin with confidence and end with beautiful memories.
+      At Kantaliya Tour & Travels, we believe every journey
+      should begin with confidence and end with beautiful memories.
       Whether you are planning a local trip, an outstation ride
       or a holiday across India, we are here to help you plan it.
     </p>
@@ -660,6 +723,63 @@ body {
     <a href="booking.html" class="about-link">
       LET'S PLAN YOUR TRIP <span>→</span>
     </a>
+  </div>
+
+</section>
+
+<!-- OWNER PROFILE: MOHAMMAD RAFIK -->
+<section class="owner-profile-section">
+
+  <div class="owner-profile-inner">
+
+    <div class="owner-profile-image reveal-about reveal-left">
+      <img
+        src="assets/images/mohammad-rafik.webp"
+        alt="Mohammad Rafik, Owner of Kantaliya Tour and Travels"
+        loading="lazy">
+    </div>
+
+    <div class="owner-profile-content reveal-about reveal-right">
+
+      <span class="owner-eyebrow">THE PERSON BEHIND THE JOURNEY</span>
+
+      <h2>Meet <em>Mohammad Rafik</em></h2>
+
+      <div class="owner-designation">
+        FOUNDER & OWNER · KANTALIYA TOUR & TRAVELS
+      </div>
+
+      <p>
+        Mohammad Rafik is the owner of Kantaliya Tour & Travels.
+        He personally handles car deals and helps customers
+        explore suitable vehicle options according to their needs.
+      </p>
+
+      <p>
+        With a focus on customer communication, vehicle selection
+        and professional dealings, his aim is to make every
+        customer interaction simple and convenient.
+      </p>
+
+      <p>
+        Whether you are looking for a vehicle deal or planning
+        your next journey, Mohammad Rafik is committed to
+        providing helpful guidance and a smooth experience.
+      </p>
+
+      <div class="owner-signature">
+        <strong>Mohammad Rafik</strong>
+        <span>FOUNDER & OWNER</span>
+      </div>
+
+      <a href="https://wa.me/919829699517"
+         target="_blank"
+         rel="noopener"
+         class="owner-contact">
+        CONNECT WITH US ↗
+      </a>
+
+    </div>
 
   </div>
 
@@ -667,23 +787,15 @@ body {
 
 <!-- OUR PROMISE -->
 <section class="promise-section">
-
   <div class="container">
 
     <div class="section-heading reveal-about">
-
       <span class="eyebrow">WHY CHOOSE US</span>
-
-      <h2>
-        Thoughtful travel,
-        <em>every time.</em>
-      </h2>
-
+      <h2>Thoughtful travel, <em>every time.</em></h2>
       <p>
         A good journey starts with good planning.
         Here is what we focus on when helping you arrange your trip.
       </p>
-
     </div>
 
     <div class="promise-grid">
@@ -743,22 +855,16 @@ body {
       </div>
 
     </div>
-
   </div>
-
 </section>
 
 <!-- EXPERIENCE BANNER -->
 <section class="experience-section">
-
   <div class="experience-content reveal-about">
 
     <span class="eyebrow">YOUR NEXT ADVENTURE STARTS HERE</span>
 
-    <h2>
-      More than a ride,<br>
-      <em>a journey to remember.</em>
-    </h2>
+    <h2>More than a ride,<br><em>a journey to remember.</em></h2>
 
     <p>
       From familiar roads to new destinations, let us help
@@ -771,20 +877,15 @@ body {
     </a>
 
   </div>
-
 </section>
 
 <!-- FINAL CTA -->
 <section class="about-cta">
-
   <div class="reveal-about">
 
     <span class="eyebrow">LET'S GET MOVING</span>
 
-    <h2>
-      Where will your next<br>
-      <em>journey take you?</em>
-    </h2>
+    <h2>Where will your next<br><em>journey take you?</em></h2>
 
     <p>
       Tell us about your travel plans.
@@ -796,28 +897,21 @@ body {
     </a>
 
   </div>
-
 </section>
 
 </main>
 
 <!-- FOOTER -->
 <footer class="footer">
-
   <div class="container footer-grid">
 
     <div>
-
       <a class="brand footer-brand" href="index.html">
         <span class="brand-mark">K</span>
         <span>KANTALIYA<small>TOUR & TRAVELS</small></span>
       </a>
 
-      <p>
-        Travel more. Worry less.<br>
-        Discover India with comfort.
-      </p>
-
+      <p>Travel more. Worry less.<br>Discover India with comfort.</p>
     </div>
 
     <div>
@@ -849,7 +943,6 @@ body {
     © 2026 Kantaliya Tour & Travels. All rights reserved.
     <span>Made for journeys across India ✦</span>
   </div>
-
 </footer>
 
 <!-- WHATSAPP -->
