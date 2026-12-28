@@ -4,7 +4,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Choose from comfortable cars and spacious group travel options.">
+<meta name="description" content="Explore comfortable cars and spacious group travel vehicles with Kantaliya Tour & Travels.">
 <title>Our Fleet | Kantaliya Tour & Travels</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -12,6 +12,316 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="assets/css/style.css">
+
+<style>
+/* FLEET PAGE PREMIUM EFFECTS */
+
+.fleet-hero-content {
+    animation: fleetHeroIn 1s ease both;
+}
+
+@keyframes fleetHeroIn {
+    from { opacity: 0; transform: translateY(35px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.fleet-intro {
+    max-width: 720px;
+    margin: 0 auto 42px;
+    text-align: center;
+}
+
+.fleet-intro p {
+    color: #777;
+    line-height: 1.8;
+}
+
+/* VEHICLE CARDS */
+
+.fleet-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+}
+
+.fleet-grid .vehicle-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 16px;
+    background: #fff;
+    border: 1px solid rgba(190, 150, 75, .17);
+    box-shadow: 0 8px 25px rgba(10, 30, 55, .06);
+    transition: transform .4s ease, box-shadow .4s ease;
+}
+
+.fleet-grid .vehicle-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 22px 45px rgba(10, 30, 55, .15);
+}
+
+.fleet-grid .vehicle-photo {
+    height: 280px;
+    position: relative;
+    overflow: hidden;
+    background: #f3f4f5;
+}
+
+.fleet-grid .vehicle-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .75s cubic-bezier(.2,.7,.2,1);
+}
+
+.fleet-grid .vehicle-card:hover .vehicle-photo img {
+    transform: scale(1.09);
+}
+
+.fleet-category {
+    position: absolute;
+    top: 18px;
+    left: 18px;
+    z-index: 2;
+    padding: 8px 13px;
+    border-radius: 30px;
+    background: #c49a55;
+    color: #fff;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.fleet-grid .vehicle-info {
+    padding: 24px;
+}
+
+.fleet-grid .vehicle-info h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 27px;
+    margin: 0 0 7px;
+}
+
+.fleet-grid .vehicle-info p {
+    color: #777;
+    margin-bottom: 17px;
+}
+
+.vehicle-highlights {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 16px 0 20px;
+}
+
+.vehicle-highlights span {
+    padding: 7px 11px;
+    border-radius: 30px;
+    background: #f5f2eb;
+    color: #695638;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.vehicle-book-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #b48a47;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: gap .3s ease;
+}
+
+.vehicle-book-link:hover {
+    gap: 15px;
+}
+
+/* FLEET STATS */
+
+.fleet-stats {
+    background: #10243a;
+    color: #fff;
+    padding: 55px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.fleet-stats::before {
+    content: "K";
+    position: absolute;
+    right: 5%;
+    top: -90px;
+    font-family: "Playfair Display", serif;
+    font-size: 280px;
+    color: rgba(255,255,255,.035);
+    pointer-events: none;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+.stat-item {
+    padding: 12px;
+}
+
+.stat-item strong {
+    display: block;
+    font-family: "Playfair Display", serif;
+    font-size: 38px;
+    color: #d6b16e;
+    margin-bottom: 7px;
+}
+
+.stat-item span {
+    color: rgba(255,255,255,.8);
+    font-size: 13px;
+}
+
+/* WHY CHOOSE US */
+
+.fleet-benefits {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.benefit-card {
+    padding: 30px 24px;
+    border: 1px solid #eee8dc;
+    border-radius: 14px;
+    background: #fff;
+    transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.benefit-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 35px rgba(10,30,55,.09);
+}
+
+.benefit-icon {
+    width: 52px;
+    height: 52px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #f6f0e4;
+    color: #b48a47;
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.benefit-card h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.benefit-card p {
+    color: #777;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* BOOKING CTA */
+
+.fleet-cta {
+    padding: 75px 20px;
+    background: linear-gradient(120deg, #10243a, #203b58);
+    color: #fff;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.fleet-cta-content {
+    position: relative;
+    z-index: 1;
+}
+
+.fleet-cta h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(32px, 5vw, 48px);
+    margin: 15px 0;
+}
+
+.fleet-cta h2 em {
+    color: #d6b16e;
+}
+
+.fleet-cta p {
+    color: rgba(255,255,255,.78);
+    margin-bottom: 27px;
+}
+
+.fleet-cta .eyebrow {
+    color: #d6b16e;
+}
+
+/* SCROLL ANIMATIONS */
+
+.fleet-reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity .8s ease, transform .8s cubic-bezier(.2,.7,.2,1);
+}
+
+.fleet-reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.fleet-reveal:nth-child(2) { transition-delay: .12s; }
+.fleet-reveal:nth-child(3) { transition-delay: .22s; }
+
+@media(max-width: 760px) {
+    .fleet-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .fleet-grid .vehicle-photo {
+        height: 245px;
+    }
+
+    .fleet-benefits {
+        grid-template-columns: 1fr;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .stat-item {
+        padding: 15px;
+        border-bottom: 1px solid rgba(255,255,255,.12);
+    }
+
+    .stat-item:last-child {
+        border-bottom: none;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+    }
+
+    .fleet-reveal {
+        opacity: 1;
+        transform: none;
+    }
+}
+</style>
 </head>
 
 <body>
@@ -55,93 +365,205 @@
 
 <main>
 
+<!-- PAGE HERO -->
 <section class="page-hero" style="--hero:url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=2000&q=85')">
-    <div class="container reveal">
+    <div class="container reveal fleet-hero-content">
         <span class="eyebrow">KANTALIYA TOUR & TRAVELS</span>
         <h1>The Right Ride<br><em>for Every Road.</em></h1>
-        <p>Choose from comfortable cars and spacious group travel options.</p>
+        <p>Comfortable journeys begin with the right vehicle. Explore our travel fleet.</p>
     </div>
 </section>
 
+<!-- FLEET INTRO -->
 <section class="section container">
 
-    <div class="section-head reveal">
+    <div class="section-head fleet-intro fleet-reveal">
         <span class="eyebrow">COMFORT ON EVERY JOURNEY</span>
         <h2>Meet your <em>travel companion.</em></h2>
-        <p>Exact model and vehicle availability are confirmed at booking.</p>
+        <p>
+            Whether you are planning a family holiday, a business trip,
+            a weekend getaway or group travel, choose a vehicle that
+            makes your journey comfortable and memorable.
+        </p>
     </div>
 
-    <div class="card-grid">
+    <!-- VEHICLES -->
+    <div class="fleet-grid">
 
-        <!-- SWIFT DZIRE - WHITE -->
-        <article class="vehicle-card reveal">
+        <!-- SWIFT -->
+        <article class="vehicle-card fleet-reveal">
             <div class="vehicle-photo">
                 <img
                     src="https://images10.gaadi.com/usedcar_image/5092039/original/processed_cc817935-9d18-4ae3-80d2-a4693a04472b.jpg"
                     alt="White Maruti Suzuki Swift Dzire front view"
                     loading="lazy">
+                <span class="fleet-category">COMPACT TRAVEL</span>
                 <span class="photo-tag">KANTALIYA FLEET</span>
             </div>
+
             <div class="vehicle-info">
                 <h3>Swift</h3>
-                <p>Compact & convenient</p>
-                <a class="text-link" href="booking.html">Enquire now ↗</a>
+                <p>Compact, convenient and suitable for everyday journeys.</p>
+
+                <div class="vehicle-highlights">
+                    <span>City Travel</span>
+                    <span>Outstation</span>
+                    <span>Comfortable Ride</span>
+                </div>
+
+                <a class="vehicle-book-link" href="booking.html">Enquire now <span>↗</span></a>
             </div>
         </article>
 
-        <!-- ERTIGA - WHITE -->
-        <article class="vehicle-card reveal">
+        <!-- ERTIGA -->
+        <article class="vehicle-card fleet-reveal">
             <div class="vehicle-photo">
                 <img
                     src="https://mc.bajajfinserv.in/media/catalog/product/m/a/marutisuzukiertigasmarthybridzxiplusatarcticwhite_additional1.jpeg"
                     alt="White Maruti Suzuki Ertiga front view"
                     loading="lazy">
+                <span class="fleet-category">FAMILY TRAVEL</span>
                 <span class="photo-tag">KANTALIYA FLEET</span>
             </div>
+
             <div class="vehicle-info">
                 <h3>Ertiga</h3>
-                <p>Comfort for the family</p>
-                <a class="text-link" href="booking.html">Enquire now ↗</a>
+                <p>A comfortable choice for family outings and longer journeys.</p>
+
+                <div class="vehicle-highlights">
+                    <span>Family Trips</span>
+                    <span>Outstation</span>
+                    <span>Holiday Travel</span>
+                </div>
+
+                <a class="vehicle-book-link" href="booking.html">Enquire now <span>↗</span></a>
             </div>
         </article>
 
-        <!-- INNOVA - GREY -->
-        <article class="vehicle-card reveal">
+        <!-- INNOVA -->
+        <article class="vehicle-card fleet-reveal">
             <div class="vehicle-photo">
                 <img
                     src="https://images10.gaadi.com/usedcar_image/UP1A.231005.007_INMOD1/original/bb7b8e9a-7f98-4cde-9713-ce0877b430b2.jpg"
                     alt="Grey Toyota Innova front view"
                     loading="lazy">
+                <span class="fleet-category">PREMIUM COMFORT</span>
                 <span class="photo-tag">KANTALIYA FLEET</span>
             </div>
+
             <div class="vehicle-info">
                 <h3>Innova</h3>
-                <p>Extra space, extra comfort</p>
-                <a class="text-link" href="booking.html">Enquire now ↗</a>
+                <p>Enjoy extra comfort and a relaxed experience on the road.</p>
+
+                <div class="vehicle-highlights">
+                    <span>Long Journeys</span>
+                    <span>Family Travel</span>
+                    <span>Outstation</span>
+                </div>
+
+                <a class="vehicle-book-link" href="booking.html">Enquire now <span>↗</span></a>
             </div>
         </article>
 
-        <!-- 17 SEATER TEMPO TRAVELLER - WHITE -->
-        <article class="vehicle-card reveal">
+        <!-- TEMPO TRAVELLER -->
+        <article class="vehicle-card fleet-reveal">
             <div class="vehicle-photo">
                 <img
                     src="https://travleflytravellerbooking.com/img/17-seater-new.jpeg"
                     alt="White 17 seater Force Tempo Traveller front view"
                     loading="lazy">
+                <span class="fleet-category">GROUP TRAVEL</span>
                 <span class="photo-tag">KANTALIYA FLEET</span>
             </div>
+
             <div class="vehicle-info">
                 <h3>Tempo Traveller</h3>
-                <p>Made for group journeys</p>
-                <a class="text-link" href="booking.html">Enquire now ↗</a>
+                <p>Spacious group travel for tours, family functions and trips.</p>
+
+                <div class="vehicle-highlights">
+                    <span>Group Tours</span>
+                    <span>Family Functions</span>
+                    <span>Outstation</span>
+                </div>
+
+                <a class="vehicle-book-link" href="booking.html">Enquire now <span>↗</span></a>
             </div>
         </article>
 
+    </div>
+
+</section>
+
+<!-- FLEET HIGHLIGHTS -->
+<section class="fleet-stats">
+    <div class="container stats-grid">
+
+        <div class="stat-item fleet-reveal">
+            <strong>01</strong>
+            <span>Travel Made Simple</span>
+        </div>
+
+        <div class="stat-item fleet-reveal">
+            <strong>All India</strong>
+            <span>Travel Services</span>
+        </div>
+
+        <div class="stat-item fleet-reveal">
+            <strong>24/7</strong>
+            <span>Booking Enquiries</span>
+        </div>
+
+    </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="section container">
+
+    <div class="section-head fleet-reveal">
+        <span class="eyebrow">THE KANTALIYA EXPERIENCE</span>
+        <h2>More than just <em>a ride.</em></h2>
+        <p>We want every journey to feel easy, comfortable and worth remembering.</p>
+    </div>
+
+    <div class="fleet-benefits">
+
+        <article class="benefit-card fleet-reveal">
+            <div class="benefit-icon">✦</div>
+            <h3>Comfortable Travel</h3>
+            <p>Choose from travel options designed for city rides, family holidays and longer journeys.</p>
+        </article>
+
+        <article class="benefit-card fleet-reveal">
+            <div class="benefit-icon">⌖</div>
+            <h3>All India Services</h3>
+            <p>Plan your journey across India with convenient travel arrangements.</p>
+        </article>
+
+        <article class="benefit-card fleet-reveal">
+            <div class="benefit-icon">♡</div>
+            <h3>Personal Assistance</h3>
+            <p>Contact our team to discuss your travel requirements and booking details.</p>
+        </article>
+
+    </div>
+
+</section>
+
+<!-- BOOKING CTA -->
+<section class="fleet-cta">
+    <div class="container fleet-cta-content fleet-reveal">
+        <span class="eyebrow">READY FOR YOUR NEXT JOURNEY?</span>
+        <h2>Your journey.<br><em>Your perfect ride.</em></h2>
+        <p>Tell us where you want to go. We will help you plan your ride.</p>
+
+        <a class="btn gold" href="booking.html">Book Your Vehicle ↗</a>
+        <a class="btn outline" href="https://wa.me/919829699517" target="_blank" style="margin-left:10px;">WhatsApp Us</a>
     </div>
 </section>
 
 </main>
 
+<!-- FOOTER -->
 <footer class="footer">
     <div class="container footer-grid">
 
@@ -189,6 +611,35 @@
 <button id="toTop" aria-label="Back to top">↑</button>
 
 <script src="assets/js/main.js"></script>
+
+<script>
+/* Fleet page scroll reveal animation */
+document.addEventListener("DOMContentLoaded", function () {
+
+    const items = document.querySelectorAll(".fleet-reveal");
+
+    if ("IntersectionObserver" in window) {
+
+        const observer = new IntersectionObserver((entries, obs) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("visible");
+                    obs.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.12,
+            rootMargin: "0px 0px -30px 0px"
+        });
+
+        items.forEach(item => observer.observe(item));
+
+    } else {
+        items.forEach(item => item.classList.add("visible"));
+    }
+
+});
+</script>
 
 </body>
 </html>
