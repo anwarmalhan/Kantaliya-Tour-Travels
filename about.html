@@ -1,3 +1,902 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Thoughtful travel planning, comfortable rides and friendly support for journeys across India."><title>About Us | Kantaliya Tour & Travels</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/css/style.css"></head><body>
-    <div class="topbar"><div class="container top-inner"><span data-en="✦ Travel across India, made personal" data-hi="✦ पूरे भारत में यादगार सफर">✦ Travel across India, made personal</span><span><a href="tel:+919829699517">+91 98296 99517</a> · <span data-en="All India Services" data-hi="पूरे भारत में सेवाएँ">All India Services</span></span></div></div>
-    <header class="site-header"><div class="container nav-wrap"><a class="brand" href="index.html"><span class="brand-mark">K</span><span>KANTALIYA<small>TOUR & TRAVELS</small></span></a><button class="menu-toggle" aria-label="Open menu">☰</button><nav class="main-nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="fleet.html">Our Fleet</a><a href="packages.html">Packages</a><a href="destinations.html">Destinations</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a><a href="booking.html" class="nav-book">Book Now ↗</a><button id="langToggle" class="lang-btn">हिंदी</button></nav></div></header><main><section class="page-hero" style="--hero:url(https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=2000&q=85)"><div class="container reveal"><span class="eyebrow">KANTALIYA TOUR & TRAVELS</span><h1>Your Journey,<br><em>Our Commitment.</em></h1><p>Thoughtful travel planning, comfortable rides and friendly support for journeys across India.</p></div></section><section class="section container split"><img class="split-img reveal" src="https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?auto=format&fit=crop&w=1000&q=85" alt="Rajasthan travel"><div class="reveal"><span class="eyebrow">THE KANTALIYA EXPERIENCE</span><h2>Travel should feel <em>effortless.</em></h2><p>Kantaliya Tour & Travels helps you plan comfortable journeys for local travel, outstation rides and holidays across India.</p><p>Our focus is clear communication, a suitable vehicle for your trip and support from enquiry to journey planning.</p><a class="btn navy" href="booking.html">Plan with us ↗</a></div></section><section class="section soft"><div class="container section-head"><span class="eyebrow">OUR PROMISE</span><h2>Thoughtful travel, <em>every time.</em></h2><p>Vehicle and driver details, pricing, inclusions and availability are confirmed directly before booking.</p></div></section></main><footer class="footer"><div class="container footer-grid"><div><a class="brand footer-brand" href="index.html"><span class="brand-mark">K</span><span>KANTALIYA<small>TOUR & TRAVELS</small></span></a><p>Travel more. Worry less.<br>Discover India with comfort.</p></div><div><h4>Explore</h4><a href="about.html">About Us</a><a href="fleet.html">Our Fleet</a><a href="packages.html">Tour Packages</a><a href="destinations.html">Destinations</a></div><div><h4>Information</h4><a href="gallery.html">Gallery</a><a href="booking.html">Book a Ride</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms & Conditions</a></div><div><h4>Get in touch</h4><a href="tel:+919829699517">+91 98296 99517</a><a href="https://wa.me/919829699517" target="_blank">WhatsApp us ↗</a><span>All India travel enquiries</span></div></div><div class="container copyright">© 2026 Kantaliya Tour & Travels. All rights reserved. <span>Made for journeys across India ✦</span></div></footer><a class="whatsapp-float" href="https://wa.me/919829699517" target="_blank" aria-label="WhatsApp">◉</a><button id="toTop" aria-label="Back to top">↑</button><script src="assets/js/main.js"></script></body></html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Discover Kantaliya Tour & Travels – your travel partner for comfortable local rides, outstation journeys and memorable holidays across India.">
+<meta name="theme-color" content="#101d32">
+<title>About Us | Kantaliya Tour & Travels</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="assets/css/style.css">
+
+<style>
+/* ABOUT PAGE PREMIUM DESIGN */
+
+:root {
+  --about-navy: #101d32;
+  --about-gold: #c9a45c;
+  --about-cream: #f8f6f1;
+  --about-text: #657083;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  overflow-x: hidden;
+}
+
+/* HERO */
+
+.about-hero {
+  min-height: 660px;
+  height: 82vh;
+  max-height: 850px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(90deg, rgba(9,19,34,.88), rgba(9,19,34,.45), rgba(9,19,34,.15)),
+    url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=2200&q=90") center/cover;
+  overflow: hidden;
+  color: white;
+}
+
+.about-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, rgba(9,19,34,.55), transparent 55%);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 850px;
+  padding: 80px 0;
+  animation: heroEnter 1.1s ease both;
+}
+
+.hero-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: #e4c78f;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  margin-bottom: 25px;
+}
+
+.hero-tag::before {
+  content: "";
+  width: 35px;
+  height: 1px;
+  background: var(--about-gold);
+}
+
+.about-hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(48px, 7vw, 88px);
+  line-height: 1.12;
+  font-weight: 500;
+  margin: 0 0 24px;
+  color: #fff;
+}
+
+.about-hero h1 em {
+  color: #e0bd7d;
+  font-weight: 500;
+}
+
+.about-hero p {
+  max-width: 550px;
+  font-size: 17px;
+  line-height: 1.9;
+  color: rgba(255,255,255,.82);
+}
+
+.hero-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 25px;
+  padding: 16px 26px;
+  background: var(--about-gold);
+  color: #111d30;
+  font-size: 13px;
+  font-weight: 800;
+  text-decoration: none;
+  letter-spacing: .5px;
+  transition: .35s ease;
+}
+
+.hero-button:hover {
+  background: white;
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px #0004;
+}
+
+/* DECORATIVE SCROLL */
+
+.scroll-note {
+  position: absolute;
+  bottom: 35px;
+  right: 7%;
+  color: white;
+  font-size: 10px;
+  letter-spacing: 3px;
+  writing-mode: vertical-rl;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.scroll-note::after {
+  content: "";
+  width: 1px;
+  height: 55px;
+  background: var(--about-gold);
+}
+
+/* INTRO SECTION */
+
+.about-intro {
+  padding-top: 115px;
+  padding-bottom: 115px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 85px;
+  align-items: center;
+}
+
+.about-visual {
+  position: relative;
+  padding: 0 35px 35px 0;
+}
+
+.about-visual img {
+  width: 100%;
+  height: 520px;
+  object-fit: cover;
+  display: block;
+  transition: transform .8s ease;
+}
+
+.about-visual:hover img {
+  transform: scale(1.025);
+}
+
+.about-visual::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 70%;
+  height: 70%;
+  border-right: 2px solid var(--about-gold);
+  border-bottom: 2px solid var(--about-gold);
+  z-index: -1;
+}
+
+.image-caption {
+  position: absolute;
+  left: -20px;
+  bottom: 70px;
+  background: var(--about-navy);
+  color: white;
+  padding: 23px 30px;
+  box-shadow: 0 15px 35px #0002;
+}
+
+.image-caption strong {
+  display: block;
+  color: #e2c17f;
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+}
+
+.image-caption span {
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.about-copy .eyebrow,
+.section-heading .eyebrow {
+  color: #aa8547;
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: 800;
+}
+
+.about-copy h2,
+.section-heading h2 {
+  font-family: 'Playfair Display', serif;
+  color: var(--about-navy);
+  font-size: clamp(35px, 4vw, 51px);
+  line-height: 1.2;
+  font-weight: 500;
+  margin: 20px 0;
+}
+
+.about-copy h2 em,
+.section-heading h2 em {
+  color: #b28b4e;
+}
+
+.about-copy p {
+  font-size: 15px;
+  color: var(--about-text);
+  line-height: 2;
+  margin-bottom: 18px;
+}
+
+.about-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+  color: var(--about-navy);
+  font-weight: 800;
+  text-decoration: none;
+  font-size: 13px;
+  border-bottom: 1px solid var(--about-gold);
+  padding-bottom: 10px;
+  transition: .3s;
+}
+
+.about-link:hover {
+  gap: 25px;
+  color: #b28b4e;
+}
+
+/* PROMISE SECTION */
+
+.promise-section {
+  background: var(--about-cream);
+  padding: 110px 0;
+}
+
+.section-heading {
+  max-width: 650px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.section-heading p {
+  color: var(--about-text);
+  line-height: 1.9;
+  font-size: 15px;
+}
+
+.promise-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.promise-card {
+  background: white;
+  padding: 40px 32px;
+  border: 1px solid #eee9df;
+  position: relative;
+  overflow: hidden;
+  transition: .4s ease;
+}
+
+.promise-card::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 3px;
+  background: var(--about-gold);
+  bottom: 0;
+  left: -100%;
+  transition: .4s;
+}
+
+.promise-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 45px rgba(16,29,50,.09);
+}
+
+.promise-card:hover::before {
+  left: 0;
+}
+
+.promise-icon {
+  width: 58px;
+  height: 58px;
+  border: 1px solid #e3d4b8;
+  color: #b18b50;
+  display: grid;
+  place-items: center;
+  font-size: 25px;
+  margin-bottom: 28px;
+  transition: .4s;
+}
+
+.promise-card:hover .promise-icon {
+  background: var(--about-navy);
+  color: white;
+  transform: rotateY(180deg);
+}
+
+.promise-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+  color: var(--about-navy);
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.promise-card p {
+  color: var(--about-text);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* EXPERIENCE BANNER */
+
+.experience-section {
+  position: relative;
+  min-height: 470px;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(rgba(10,24,42,.87), rgba(10,24,42,.87)),
+    url("https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=2000&q=85") center/cover fixed;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.experience-content {
+  max-width: 800px;
+  margin: auto;
+}
+
+.experience-content .eyebrow {
+  color: #e4c78f;
+  letter-spacing: 4px;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.experience-content h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(37px, 5vw, 58px);
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 22px 0;
+  color: white;
+}
+
+.experience-content h2 em {
+  color: #e0bd7d;
+}
+
+.experience-content p {
+  color: #d7dce4;
+  font-size: 15px;
+  line-height: 2;
+  max-width: 650px;
+  margin: auto;
+}
+
+.experience-content .hero-button {
+  margin-top: 30px;
+}
+
+/* FINAL CTA */
+
+.about-cta {
+  padding: 100px 20px;
+  background: #f8f6f1;
+  text-align: center;
+}
+
+.about-cta h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(35px, 5vw, 53px);
+  color: var(--about-navy);
+  font-weight: 500;
+  margin-bottom: 18px;
+}
+
+.about-cta h2 em {
+  color: #b18b50;
+}
+
+.about-cta p {
+  color: var(--about-text);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.about-cta .hero-button {
+  margin-top: 25px;
+}
+
+/* REVEAL ANIMATION */
+
+.reveal-about {
+  opacity: 0;
+  transform: translateY(45px);
+  transition: opacity .9s ease, transform .9s cubic-bezier(.2,.7,.2,1);
+}
+
+.reveal-about.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-left {
+  transform: translateX(-50px);
+}
+
+.reveal-left.visible {
+  transform: translateX(0);
+}
+
+.reveal-right {
+  transform: translateX(50px);
+}
+
+.reveal-right.visible {
+  transform: translateX(0);
+}
+
+@keyframes heroEnter {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 900px) {
+  .about-intro {
+    gap: 45px;
+  }
+
+  .promise-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media(max-width: 650px) {
+  .about-hero {
+    min-height: 570px;
+    height: 75vh;
+    background-position: center;
+  }
+
+  .about-hero h1 {
+    font-size: 49px;
+  }
+
+  .about-hero p {
+    font-size: 14px;
+  }
+
+  .scroll-note {
+    display: none;
+  }
+
+  .about-intro {
+    grid-template-columns: 1fr;
+    gap: 50px;
+    padding-top: 75px;
+    padding-bottom: 75px;
+  }
+
+  .about-visual img {
+    height: 380px;
+  }
+
+  .image-caption {
+    left: 0;
+    bottom: 55px;
+  }
+
+  .promise-section {
+    padding: 75px 0;
+  }
+
+  .promise-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .promise-card {
+    padding: 32px 25px;
+  }
+
+  .experience-section {
+    background-attachment: scroll;
+  }
+
+  .about-cta {
+    padding: 75px 20px;
+  }
+}
+
+@media(prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+
+  .reveal-about {
+    opacity: 1;
+    transform: none;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="container top-inner">
+    <span data-en="✦ Travel across India, made personal" data-hi="✦ पूरे भारत में यादगार सफर">✦ Travel across India, made personal</span>
+    <span>
+      <a href="tel:+919829699517">+91 98296 99517</a>
+      · <span data-en="All India Services" data-hi="पूरे भारत में सेवाएँ">All India Services</span>
+    </span>
+  </div>
+</div>
+
+<!-- NAVIGATION -->
+<header class="site-header">
+  <div class="container nav-wrap">
+
+    <a class="brand" href="index.html">
+      <span class="brand-mark">K</span>
+      <span>KANTALIYA<small>TOUR & TRAVELS</small></span>
+    </a>
+
+    <button class="menu-toggle" aria-label="Open menu">☰</button>
+
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="fleet.html">Our Fleet</a>
+      <a href="packages.html">Packages</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+      <a href="booking.html" class="nav-book">Book Now ↗</a>
+      <button id="langToggle" class="lang-btn">हिंदी</button>
+    </nav>
+
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="about-hero">
+  <div class="container">
+    <div class="hero-content">
+
+      <span class="hero-tag">KANTALIYA TOUR & TRAVELS</span>
+
+      <h1>
+        Your Journey,<br>
+        <em>Our Commitment.</em>
+      </h1>
+
+      <p>
+        Every journey has a story. We help make yours more comfortable,
+        convenient and memorable with thoughtful travel planning
+        across India.
+      </p>
+
+      <a href="booking.html" class="hero-button">
+        PLAN YOUR JOURNEY <span>↗</span>
+      </a>
+
+    </div>
+  </div>
+
+  <div class="scroll-note">SCROLL TO EXPLORE</div>
+</section>
+
+<!-- ABOUT INTRO -->
+<section class="container about-intro">
+
+  <div class="about-visual reveal-about reveal-left">
+
+    <img
+      src="https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?auto=format&fit=crop&w=1100&q=90"
+      alt="Beautiful Rajasthan architecture and travel">
+
+    <div class="image-caption">
+      <strong>Explore India</strong>
+      <span>DISCOVER MORE · TRAVEL BETTER</span>
+    </div>
+
+  </div>
+
+  <div class="about-copy reveal-about reveal-right">
+
+    <span class="eyebrow">THE KANTALIYA EXPERIENCE</span>
+
+    <h2>
+      Travel should feel
+      <em>effortless.</em>
+    </h2>
+
+    <p>
+      At Kantaliya Tour & Travels, we believe every journey should
+      begin with confidence and end with beautiful memories.
+      Whether you are planning a local trip, an outstation ride
+      or a holiday across India, we are here to help you plan it.
+    </p>
+
+    <p>
+      We focus on understanding your travel requirements,
+      helping you choose a suitable vehicle and providing clear
+      information about your journey before booking.
+    </p>
+
+    <p>
+      From the first enquiry to your travel arrangements,
+      our aim is to make planning simple and convenient.
+    </p>
+
+    <a href="booking.html" class="about-link">
+      LET'S PLAN YOUR TRIP <span>→</span>
+    </a>
+
+  </div>
+
+</section>
+
+<!-- OUR PROMISE -->
+<section class="promise-section">
+
+  <div class="container">
+
+    <div class="section-heading reveal-about">
+
+      <span class="eyebrow">WHY CHOOSE US</span>
+
+      <h2>
+        Thoughtful travel,
+        <em>every time.</em>
+      </h2>
+
+      <p>
+        A good journey starts with good planning.
+        Here is what we focus on when helping you arrange your trip.
+      </p>
+
+    </div>
+
+    <div class="promise-grid">
+
+      <div class="promise-card reveal-about">
+        <div class="promise-icon">✧</div>
+        <h3>Personal Attention</h3>
+        <p>
+          We listen to your travel requirements and help you
+          plan a journey that suits your destination and needs.
+        </p>
+      </div>
+
+      <div class="promise-card reveal-about">
+        <div class="promise-icon">◇</div>
+        <h3>Comfortable Travel</h3>
+        <p>
+          Choose a suitable vehicle for your local rides,
+          family outings and outstation journeys.
+        </p>
+      </div>
+
+      <div class="promise-card reveal-about">
+        <div class="promise-icon">✦</div>
+        <h3>Clear Communication</h3>
+        <p>
+          Get clear information about vehicle details,
+          pricing and travel arrangements before confirming.
+        </p>
+      </div>
+
+      <div class="promise-card reveal-about">
+        <div class="promise-icon">◎</div>
+        <h3>Flexible Journeys</h3>
+        <p>
+          Discuss your destination, travel dates and
+          requirements to explore suitable travel options.
+        </p>
+      </div>
+
+      <div class="promise-card reveal-about">
+        <div class="promise-icon">⌖</div>
+        <h3>Explore India</h3>
+        <p>
+          Plan local travel, intercity rides and holidays
+          to destinations across India.
+        </p>
+      </div>
+
+      <div class="promise-card reveal-about">
+        <div class="promise-icon">♡</div>
+        <h3>Friendly Support</h3>
+        <p>
+          We aim to make your travel enquiry and booking
+          process simple, helpful and convenient.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- EXPERIENCE BANNER -->
+<section class="experience-section">
+
+  <div class="experience-content reveal-about">
+
+    <span class="eyebrow">YOUR NEXT ADVENTURE STARTS HERE</span>
+
+    <h2>
+      More than a ride,<br>
+      <em>a journey to remember.</em>
+    </h2>
+
+    <p>
+      From familiar roads to new destinations, let us help
+      you plan your next travel experience.
+      Your destination is waiting.
+    </p>
+
+    <a href="destinations.html" class="hero-button">
+      EXPLORE DESTINATIONS <span>↗</span>
+    </a>
+
+  </div>
+
+</section>
+
+<!-- FINAL CTA -->
+<section class="about-cta">
+
+  <div class="reveal-about">
+
+    <span class="eyebrow">LET'S GET MOVING</span>
+
+    <h2>
+      Where will your next<br>
+      <em>journey take you?</em>
+    </h2>
+
+    <p>
+      Tell us about your travel plans.
+      We would be happy to help you get started.
+    </p>
+
+    <a href="booking.html" class="hero-button">
+      BOOK YOUR JOURNEY <span>↗</span>
+    </a>
+
+  </div>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+  <div class="container footer-grid">
+
+    <div>
+
+      <a class="brand footer-brand" href="index.html">
+        <span class="brand-mark">K</span>
+        <span>KANTALIYA<small>TOUR & TRAVELS</small></span>
+      </a>
+
+      <p>
+        Travel more. Worry less.<br>
+        Discover India with comfort.
+      </p>
+
+    </div>
+
+    <div>
+      <h4>Explore</h4>
+      <a href="about.html">About Us</a>
+      <a href="fleet.html">Our Fleet</a>
+      <a href="packages.html">Tour Packages</a>
+      <a href="destinations.html">Destinations</a>
+    </div>
+
+    <div>
+      <h4>Information</h4>
+      <a href="gallery.html">Gallery</a>
+      <a href="booking.html">Book a Ride</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms & Conditions</a>
+    </div>
+
+    <div>
+      <h4>Get in touch</h4>
+      <a href="tel:+919829699517">+91 98296 99517</a>
+      <a href="https://wa.me/919829699517" target="_blank" rel="noopener">WhatsApp us ↗</a>
+      <span>All India travel enquiries</span>
+    </div>
+
+  </div>
+
+  <div class="container copyright">
+    © 2026 Kantaliya Tour & Travels. All rights reserved.
+    <span>Made for journeys across India ✦</span>
+  </div>
+
+</footer>
+
+<!-- WHATSAPP -->
+<a class="whatsapp-float"
+   href="https://wa.me/919829699517"
+   target="_blank"
+   rel="noopener"
+   aria-label="WhatsApp">◉</a>
+
+<button id="toTop" aria-label="Back to top">↑</button>
+
+<script src="assets/js/main.js"></script>
+
+<script>
+/* SCROLL REVEAL ANIMATION */
+
+const revealElements = document.querySelectorAll('.reveal-about');
+
+if ('IntersectionObserver' in window) {
+
+  const observer = new IntersectionObserver((entries) => {
+
+    entries.forEach((entry) => {
+
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+
+    });
+
+  }, {
+    threshold: 0.12
+  });
+
+  revealElements.forEach((element) => {
+    observer.observe(element);
+  });
+
+} else {
+
+  revealElements.forEach((element) => {
+    element.classList.add('visible');
+  });
+
+}
+</script>
+
+</body>
+</html>
